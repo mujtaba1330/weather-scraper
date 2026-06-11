@@ -1,0 +1,38 @@
+Temperatures in the most famous cities 
+20/04/25
+================================
+ City Name       |   Temperature | Weather condition
+-----------------+---------------+-----------------------------
+ Amsterdam       |             6 | Clear sky
+ Antalya         |            15 | Few clouds
+ Auckland        |            22 | Broken clouds
+ Bali            |            18 | Clear sky
+ Barcelona       |            13 | Clear sky
+ Buenos Aires    |            16 | Clear sky
+ Cairo           |            19 | Clear sky
+ Cancún          |            28 | Clear sky
+ Cape Town       |            20 | Broken clouds
+ Dubai           |            23 | Clear sky
+ Hanoi           |            26 | Clear sky
+ Hong Kong       |            26 | Partly cloudy
+ Honolulu        |            28 | Moderate rain
+ Ibiza Town      |            15 | Clear sky
+ Istanbul        |            10 | Partly cloudy
+ Lima            |            21 | Partly cloudy
+ London          |             8 | Clear sky
+ Marmagao        |            27 | Overcast clouds
+ Oslo            |             7 | Drizzle
+ Paris           |            14 | Broken clouds
+ Phuket          |            26 | Moderate rain
+ Rhodes          |            17 | Clear sky
+ Rio de Janeiro  |            25 | Moderate rain
+ Rome            |            13 | Clear sky
+ Seoul           |            11 | Overcast clouds
+ Sharm el Sheikh |            26 | Clear sky
+ Singapore       |            26 | Broken clouds
+ Sydney          |            22 | Clear sky
+ Tenerife        |            19 | Light intensity shower rain
+ Tokyo           |            21 | Broken clouds
+ Toronto         |            13 | Broken clouds
+ Venice          |            13 | Few clouds
+ Vienna          |            13 | Clear sky
